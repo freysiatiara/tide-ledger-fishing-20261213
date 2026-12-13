@@ -1,0 +1,28 @@
+/* Tideledger Cove page shell: the whole game is one 1280x480 canvas, scaled to fit. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #06222e; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+#tideledger-cove { width: min(1280px, 100vw); }
+#sea-canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+  cursor: crosshair;
+  touch-action: none;
+}
+@media (max-height: 520px) { #touch-note { display: none; } }
+#touch-note {
+  color: #9fd8d2;
+  font-size: 13px;
+  text-align: center;
+  padding: 6px 4px 2px;
+  letter-spacing: 0.02em;
+}
