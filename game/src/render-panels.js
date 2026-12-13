@@ -138,7 +138,7 @@ export function drawSidePanel(ctx, g) {
 export function drawTensionMeter(ctx, g) {
   const d = g.duel;
   const x = 250, y = 418, w = 560, h = 20;
-  roundedPanel(ctx, x - 14, y - 34, w + 156, 74);
+  roundedPanel(ctx, x - 14, y - 34, w + 156, 84);
   text(ctx, 'LINE TENSION — keep it in the green', x, y - 12, 15, INK, true);
   text(ctx, d.statusLine(), x + w, y - 12, 15, d.isSurging ? '#ffb08a' : '#a9e8b8', true, 'right');
   const scale = (v) => x + (v / (d.snapLimit + 20)) * w;
