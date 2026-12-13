@@ -1,4 +1,6 @@
-# Tideledger Cove — a tide-clock fishing day
+# tide-ledger-fishing-20261213
+
+**Tideledger Cove — a tide-clock fishing day**
 
 [![make.fun bounty](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
 [![rank](https://make.fun/badge/best-fishing-game-20261213-1200/freysiatiara/tide-ledger-fishing-20261213/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
